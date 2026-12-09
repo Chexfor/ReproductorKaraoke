@@ -4,7 +4,7 @@ export interface ICommand<TResult = void> {
 }
 
 export abstract class BaseCommand<TResult = void> implements ICommand<TResult> {
-  declare readonly _result?: TResult;
+  readonly _result?: TResult;
   abstract readonly type: string;
 }
 
@@ -18,7 +18,7 @@ export interface IQuery<TResult> {
 }
 
 export abstract class BaseQuery<TResult> implements IQuery<TResult> {
-  declare readonly _result?: TResult;
+  readonly _result?: TResult;
   abstract readonly type: string;
 }
 
